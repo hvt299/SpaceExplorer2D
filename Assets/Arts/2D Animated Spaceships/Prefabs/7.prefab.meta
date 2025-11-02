@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 2674c1d0c2a8930479d94ed1aba557c4
+timeCreated: 1501522558
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 96852
+  packageName: 2D Animated Spaceships
+  packageVersion: 1.0
+  assetPath: Assets/2D Animated Spaceships/Prefabs/7.prefab
+  uploadId: 325002

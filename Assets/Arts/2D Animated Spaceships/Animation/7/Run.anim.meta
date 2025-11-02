@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: be8730560cdf357499e730caffe558c4
+timeCreated: 1501522487
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 96852
+  packageName: 2D Animated Spaceships
+  packageVersion: 1.0
+  assetPath: Assets/2D Animated Spaceships/Animation/7/Run.anim
+  uploadId: 325002
